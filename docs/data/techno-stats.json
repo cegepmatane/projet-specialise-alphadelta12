@@ -66,16 +66,16 @@
   "releases_url": "https://api.github.com/repos/pixijs/pixijs/releases{/id}",
   "deployments_url": "https://api.github.com/repos/pixijs/pixijs/deployments",
   "created_at": "2013-01-21T22:40:50Z",
-  "updated_at": "2026-11-23T07:29:26Z",
-  "pushed_at": "2026-11-20T16:36:15Z",
+  "updated_at": "2026-11-30T05:05:49Z",
+  "pushed_at": "2026-11-29T21:32:29Z",
   "git_url": "git://github.com/pixijs/pixijs.git",
   "ssh_url": "git@github.com:pixijs/pixijs.git",
   "clone_url": "https://github.com/pixijs/pixijs.git",
   "svn_url": "https://github.com/pixijs/pixijs",
   "homepage": "http://pixijs.com",
-  "size": 138460,
-  "stargazers_count": 48883,
-  "watchers_count": 48883,
+  "size": 138699,
+  "stargazers_count": 48960,
+  "watchers_count": 48960,
   "language": "TypeScript",
   "has_issues": true,
   "has_projects": true,
@@ -83,11 +83,11 @@
   "has_wiki": true,
   "has_pages": false,
   "has_discussions": true,
-  "forks_count": 5180,
+  "forks_count": 5189,
   "mirror_url": null,
   "archived": false,
   "disabled": false,
-  "open_issues_count": 448,
+  "open_issues_count": 475,
   "license": {
     "key": "mit",
     "name": "MIT License",
@@ -116,9 +116,9 @@
     "webgl"
   ],
   "visibility": "public",
-  "forks": 5180,
-  "open_issues": 448,
-  "watchers": 48883,
+  "forks": 5189,
+  "open_issues": 475,
+  "watchers": 48960,
   "default_branch": "dev",
   "temp_clone_token": null,
   "custom_properties": {
@@ -145,6 +145,6 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "network_count": 5180,
-  "subscribers_count": 983
+  "network_count": 5189,
+  "subscribers_count": 988
 }

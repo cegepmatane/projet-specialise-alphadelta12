@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 37768,
       "digest": "sha256:1a53ba811cd17d1690d6800bdb752bc30eec18dd87f3e0297ce1424712ed36bf",
-      "download_count": 17,
+      "download_count": 20,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/advanced-blend-modes.js"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 67567,
       "digest": "sha256:a5591262ffb60888d37d7f95c751ef587644ad0c77f32a9a4252a787b4696de9",
-      "download_count": 33,
+      "download_count": 38,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/advanced-blend-modes.js.map"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 31682,
       "digest": "sha256:9e52bed75bb3b9c222eafcf87847edf0f1f63a4663cef6f09329214e95c9f4bb",
-      "download_count": 16,
+      "download_count": 21,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/advanced-blend-modes.min.js"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 63716,
       "digest": "sha256:a140392e8ec7af411a44769abe2e916d9cf1de5af8ffb2c41d8e100883d4f0f3",
-      "download_count": 30,
+      "download_count": 35,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/advanced-blend-modes.min.js.map"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 45367,
       "digest": "sha256:6501902c32151be5a7420cf7785d7ca1a711e9943e74d29cb0deb9559cbb6a76",
-      "download_count": 16,
+      "download_count": 22,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/gif.js"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 88263,
       "digest": "sha256:7506b469ef77f9401d1a0337b586441bcd113257921ee9c7347833eb46479078",
-      "download_count": 36,
+      "download_count": 41,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/gif.js.map"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 14930,
       "digest": "sha256:f99a7a6756562b1d2416cb871c5d95d977fcec6f7dd2bf87a78b26bf8c52e1bf",
-      "download_count": 15,
+      "download_count": 18,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/gif.min.js"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 71858,
       "digest": "sha256:5c164ee8b17a3f02afa72255352b23dfe265764576324d8146bedead7153db42",
-      "download_count": 31,
+      "download_count": 36,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/gif.min.js.map"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 15978,
       "digest": "sha256:ffa0254d3becf3ded65724b81cef3d3cfd35f3384d395f355bd5690ef7ce46cf",
-      "download_count": 14,
+      "download_count": 19,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/html-source.js"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 40280,
       "digest": "sha256:caa439d9b99fa6e84b99f17fd36dfe8fb6f5ab726073268a82beff569821f2ee",
-      "download_count": 33,
+      "download_count": 38,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/html-source.js.map"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5153,
       "digest": "sha256:7b2dfa2c9a994f432f0953ad0de507337009e2280b450ede0830a743699f3922",
-      "download_count": 14,
+      "download_count": 18,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/html-source.min.js"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 35975,
       "digest": "sha256:d00df678c31d5056cf6f0c47e69887563da16fdb0b00ad517b66fd4dd6242cd8",
-      "download_count": 14,
+      "download_count": 18,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/html-source.min.js.map"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 6826,
       "digest": "sha256:90a46defcef493090a1a81998a5bbfaa0b5e6885bdcbb1c68ec43adb18629006",
-      "download_count": 14,
+      "download_count": 18,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/math-extras.js"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 20799,
       "digest": "sha256:c7f25dd64db8db474adada33ceafa73ae152cacb0090b711316dccf3f9e03b03",
-      "download_count": 12,
+      "download_count": 16,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/math-extras.js.map"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 2824,
       "digest": "sha256:aa2ed61e14a333375e246a88d9b1c108e7c5f8f4ba466898076f06a31ea03d1a",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/math-extras.min.js"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 15551,
       "digest": "sha256:c01ef05c1864be4e0df938c06046d94369c4c6b3b48a280fdb60a9a7dc6dd377",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/math-extras.min.js.map"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 2616579,
       "digest": "sha256:3e363943770e90a438c876dda1ef50e885d1e4c4f2f0932b98ee59bd801055a5",
-      "download_count": 31,
+      "download_count": 68,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/pixi.js"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 1763307,
       "digest": "sha256:a820c62e9ec578242dbb8f90f33cf463e3da4ef3eb93d5b1cda2e59b590200b8",
-      "download_count": 22,
+      "download_count": 54,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/pixi.js.d.ts"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 5743494,
       "digest": "sha256:aa433cf827fdea3b81846f9b2eb2aa74d3c4d651317aaad699ef8af8a3d06d06",
-      "download_count": 23,
+      "download_count": 55,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/pixi.js.map"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 912519,
       "digest": "sha256:a2c8ff6d25df3c712e87c7e4a2ddd9e2e2387e2fba01ee9f26d935ed183c0a3b",
-      "download_count": 39,
+      "download_count": 80,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/pixi.min.js"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 5047145,
       "digest": "sha256:ca941cf36c2a4a722d8aba06947bc7673912381940e66c7365fe4ea240378fc5",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/pixi.min.js.map"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 913218,
       "digest": "sha256:80c1bfa29b207c611b66551f92de5b368b7c0e457b835682907dec274af21bd9",
-      "download_count": 25,
+      "download_count": 61,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/pixi.min.mjs"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 5047577,
       "digest": "sha256:df5e7bc19bfc753bd06185083c874f1897e1f822e22d018ae48b0d3d238d8205",
-      "download_count": 18,
+      "download_count": 50,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/pixi.min.mjs.map"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 2336869,
       "digest": "sha256:9b12608f858e3118147c16d5f0efd0e4c77d333851739f0317cb409e06862419",
-      "download_count": 20,
+      "download_count": 52,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/pixi.mjs"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 5742712,
       "digest": "sha256:654b7620ac373b73a8a74afa9b591d0f9c77ddc3136773440ca2cf37d498715a",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/pixi.mjs.map"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 36418,
       "digest": "sha256:2b05d0491aca15c7944ac80d2cd26dc4fc8486fd9a7056f3c806d1766db05281",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/unsafe-eval.js"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 100404,
       "digest": "sha256:13f50b63690b3bf3c9f4e8d61c3a42c6c050673b080e7e6be7a782cdc3acaf8c",
-      "download_count": 12,
+      "download_count": 15,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/unsafe-eval.js.map"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 15901,
       "digest": "sha256:810d09c20fa7f3c2e09c45519a40d36ca90f96ba14cd5707b0e98c4427f664ad",
-      "download_count": 15,
+      "download_count": 19,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/unsafe-eval.min.js"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 81731,
       "digest": "sha256:cbdead93fbafe9e48e8c8b0ed56fc49bfa3cc38907e43e9e94ae11f0abea5680",
-      "download_count": 12,
+      "download_count": 16,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/unsafe-eval.min.js.map"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 2683684,
       "digest": "sha256:34a47f2f05ee65f58e9a36618bc6db354297bb2ed07372c9593f1f3a4d6b333e",
-      "download_count": 13,
+      "download_count": 18,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/webworker.js"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 5735768,
       "digest": "sha256:07061aa662d52f862165a17939ef74b7b3d84b5d99c42add92aa9c7fee516c99",
-      "download_count": 19,
+      "download_count": 51,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/webworker.js.map"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 939510,
       "digest": "sha256:4291f86132c351ce2324431aaaeca58cac4446c21a2e5608f6c7987d94cdbe96",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:50Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/webworker.min.js"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 5025192,
       "digest": "sha256:6cb306448e399165e03de7c933e698800e6bf5c024a8d24635356130c9ac0af4",
-      "download_count": 13,
+      "download_count": 17,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/webworker.min.js.map"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 940181,
       "digest": "sha256:5c0a00fdcfa15f61a5d10a7486ccb8ce937edb7c12ee058e7e9ca35c12ef1242",
-      "download_count": 14,
+      "download_count": 17,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/webworker.min.mjs"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 5025805,
       "digest": "sha256:4f8e81a11011bcc37d08c63515287c7cc10e52fe57fc93bfc2f053e5add40bdc",
-      "download_count": 14,
+      "download_count": 19,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/webworker.min.mjs.map"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 2394679,
       "digest": "sha256:da8f83c3c3913dc5707b078e5ada04fffa15ff06c9a3ac831c034979b68bca9c",
-      "download_count": 13,
+      "download_count": 17,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/webworker.mjs"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 5734995,
       "digest": "sha256:b5765a7349db246a60c64f5909b04d27f8fb9eaf99c651fe6525ef38654d172a",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-11-11T13:19:50Z",
       "updated_at": "2026-11-11T13:19:51Z",
       "browser_download_url": "https://github.com/pixijs/pixijs/releases/download/v8.23.0/webworker.mjs.map"
